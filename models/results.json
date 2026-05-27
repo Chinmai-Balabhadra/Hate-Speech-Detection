@@ -1,0 +1,71 @@
+{
+  "model_name": "best_model",
+  "model_label": "Logistic Regression",
+  "model_path": "D:\\HateSpeechDetection\\models",
+  "best_model": "Logistic Regression",
+  "best_model_slug": "best_model",
+  "selection_metric": "f1_macro",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.9045244032775205,
+      "balanced_accuracy": 0.9012092276014011,
+      "precision_macro": 0.8543215913325519,
+      "recall_macro": 0.9012092276014011,
+      "f1_macro": 0.8720200393261041,
+      "report": "                    precision    recall  f1-score   support\n\n       Hate Speech       0.86      0.83      0.84       458\nOffensive Language       0.97      0.91      0.94      1930\n     Normal Speech       0.74      0.97      0.84       419\n\n          accuracy                           0.90      2807\n         macro avg       0.85      0.90      0.87      2807\n      weighted avg       0.91      0.90      0.91      2807\n",
+      "confusion_matrix": [
+        [
+          378,
+          51,
+          29
+        ],
+        [
+          58,
+          1755,
+          117
+        ],
+        [
+          3,
+          10,
+          406
+        ]
+      ]
+    }
+  },
+  "metrics": {
+    "accuracy": 0.9045244032775205,
+    "balanced_accuracy": 0.9012092276014011,
+    "precision_macro": 0.8543215913325519,
+    "recall_macro": 0.9012092276014011,
+    "f1_macro": 0.8720200393261041,
+    "report": "                    precision    recall  f1-score   support\n\n       Hate Speech       0.86      0.83      0.84       458\nOffensive Language       0.97      0.91      0.94      1930\n     Normal Speech       0.74      0.97      0.84       419\n\n          accuracy                           0.90      2807\n         macro avg       0.85      0.90      0.87      2807\n      weighted avg       0.91      0.90      0.91      2807\n",
+    "confusion_matrix": [
+      [
+        378,
+        51,
+        29
+      ],
+      [
+        58,
+        1755,
+        117
+      ],
+      [
+        3,
+        10,
+        406
+      ]
+    ]
+  },
+  "audit": {
+    "train_size": 22455,
+    "validation_size": 2807,
+    "test_size": 2807,
+    "total_samples": 28069,
+    "class_distribution": {
+      "1": 19306,
+      "0": 4574,
+      "2": 4189
+    }
+  }
+}

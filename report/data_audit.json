@@ -1,0 +1,12 @@
+{
+  "raw_rows": 28069,
+  "usable_rows": 25584,
+  "multilingual_augmented_rows": 3286,
+  "duplicate_tweet_label_rows": 2177,
+  "conflicting_duplicate_texts": 0,
+  "class_distribution": {
+    "Hate Speech": 2410,
+    "Offensive Language": 19039,
+    "Normal Speech": 4135
+  }
+}

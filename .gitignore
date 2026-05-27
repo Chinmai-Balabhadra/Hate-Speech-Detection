@@ -1,0 +1,91 @@
+# ─── Secrets & Environment Variables ─────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+secrets.yaml
+config/secrets.*
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+.Python
+
+# ─── Virtual Environment ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.env/
+
+# ─── Jupyter / Notebooks ──────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─── Testing & Coverage ───────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+
+# ─── Trained Model Artifacts (large binary files) ─────────────────────────────
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.bin
+models/*.onnx
+# Keep metadata/results JSON so model info is visible
+!models/metadata.json
+!models/results.json
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+*.out
+
+# ─── Dataset (often large / potentially sensitive) ────────────────────────────
+dataset/
+*.csv
+# Allow the example/report CSVs to be committed if needed
+!report/*.csv
+
+# ─── Reports & Temp Outputs ───────────────────────────────────────────────────
+report/misclassification_analysis.csv
+
+# ─── Temporary / Scratch Files ────────────────────────────────────────────────
+tmp_*.py
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ─── OS & Editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# ─── Docker ───────────────────────────────────────────────────────────────────
+# (Dockerfile is intentionally committed; ignore local override files)
+docker-compose.override.yml
+
+# ─── MyPy / Type Checking ─────────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json

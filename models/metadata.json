@@ -1,0 +1,12 @@
+{
+  "model_name": "best_model",
+  "model_label": "Logistic Regression",
+  "label_map": {
+    "0": "Hate Speech",
+    "1": "Offensive Language",
+    "2": "Normal Speech"
+  },
+  "num_labels": 3,
+  "task": "hate_speech_classification",
+  "training_dataset": "local hate speech dataset + multilingual bootstrap examples"
+}
